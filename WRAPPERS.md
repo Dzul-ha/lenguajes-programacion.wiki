@@ -6,3 +6,6 @@ PRIMITIVO
 ENVUELVE A: int, float, char, long, double
 OBJETIVO: TRANSFORMAR UN STRING QUE PARECE NÚMERO A UN NÚMERO VERDADERO.
 
+PRIMITIVOS:
+Integrales: byte, short, int, long.
+Flotantes: float, double.
