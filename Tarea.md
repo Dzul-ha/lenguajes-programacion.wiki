@@ -6,5 +6,5 @@ Map
 Sort
 Vector
 Linkedlist
-
++input/output+serialización
 hacer 3 planas de validar opcion y test pregunta
